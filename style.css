@@ -21,3 +21,7 @@ button#mango {
   margin: 20px auto;
   padding: 20px;
 }
+
+button#Clear {
+  background-color: #da7777;
+}
